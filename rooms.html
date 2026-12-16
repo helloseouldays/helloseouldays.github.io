@@ -21,6 +21,7 @@
     (앞 단계에서는 201 Jade 챕터 하나만 시범으로 있었습니다.)
   · 방 전환: URL 해시(#jade / #persimmon / #indigo / #plum, 기본 #jade)와
     상단 4객실 인덱스 바(.rindex) · 하단 `다른 객실 보기` 카드로 챕터가 바뀝니다.
+    인덱스 바 맨 왼쪽 `← 전체`(index.html#rooms)는 스크롤 영역 밖에 고정되어 모바일에서도 항상 보입니다.
     해시가 바뀌면 페이지 최상단으로 스크롤합니다. 챕터는 display:none 으로 감춰
     한 번에 한 방만 보이므로, 4개 챕터를 세로로 4배 쌓지 않습니다.
   · 네 챕터 모두 `객실 안의 것` 다음에 `룸 더 살펴보기`(.rgal) 사진 격자가 있습니다.
@@ -28,7 +29,7 @@
     라이트박스(#rlb)는 지금 보고 있는 방의 사진만 대상으로 이전·다음과 카운터가 돕니다.
   · 원본 파일은 seouldays-landing/rooms.html. 사진은 ./img/ 상대 경로를 쓰고,
     `python3 tools/inline.py` 가 배포용 upload/rooms.html(사진 base64 인라인)을 만듭니다.
-  · index.html 의 네 객실 모달에 `이 방의 이야기 더 보기 →`(rooms.html#jade 등) 링크가 있습니다.
+  · index.html 의 네 객실 카드가 rooms.html#jade · #persimmon · #indigo · #plum 으로 바로 연결됩니다(2026-12-16 밤 상세 모달 제거).
   · 외부 예약 링크는 스크립트 아래 BOOKING_URL 상수 하나로 관리합니다(index.html 과 같은 값).
   · 사진 출처: 2026-12-16 촬영 실사진(img/room-{jade,persimmon,indigo,plum}.jpg · -01~15.jpg).
     창밖 풍경·옛 사진 출처·설계자 등 확인되지 않은 사실은 쓰지 않았습니다.
@@ -126,7 +127,12 @@ figure{margin:0}
    객실 인덱스 바 — 4개 방 전환 (sticky · 상단 고정 바 아래에 붙음)
    ================================================================== */
 .rindex{position:sticky;top:var(--hdr-h);z-index:85;background:var(--linen-2);border-bottom:1px solid var(--line)}
-.rindex-in{display:flex;align-items:stretch;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.rindex-wrap{display:flex;align-items:stretch;min-width:0}
+.rback{position:relative;display:flex;align-items:center;gap:5px;flex:none;padding:15px 15px 15px 0;border-right:1px solid var(--line-soft);white-space:nowrap;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;line-height:1.2;color:var(--ink);transition:color .2s}
+.rback .arw{font-size:14px;line-height:1;color:var(--terra);transition:transform .22s}
+.rback:hover{color:var(--terra)}
+.rback:hover .arw{transform:translateX(-3px)}
+.rindex-in{display:flex;align-items:stretch;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
 .rindex-in::-webkit-scrollbar{display:none}
 .ritem{position:relative;display:flex;align-items:baseline;gap:7px;flex:none;padding:15px 18px;border-left:1px solid var(--line-soft);white-space:nowrap;transition:background .2s}
 .ritem:first-child{border-left:0}
@@ -372,6 +378,7 @@ figure{margin:0}
   .bookbar-btn{flex:none;min-height:42px;padding:9px 16px;font-size:12.5px}
 }
 @media (max-width:820px){
+  .rback{padding:13px 12px 13px 0;font-size:11.5px}
   .ritem{padding:13px 13px}
   .ritem .ri-name{font-size:15px}
   .ritem .ri-time{display:none}
@@ -388,6 +395,7 @@ figure{margin:0}
   .rhero-inner{padding-bottom:34px}
   .rhero-text{padding-top:38px}
   .rhero-kicker{letter-spacing:.28em;font-size:10.5px}
+  .rback{padding:12px 10px 12px 0;font-size:11.5px;letter-spacing:.06em;gap:4px}
   .ritem{padding:12px 11px;gap:5px}
   .ritem .ri-num{font-size:9.5px;letter-spacing:.1em}
   .ritem .ri-name{font-size:14px}
@@ -407,6 +415,8 @@ figure{margin:0}
   .logo{font-size:15px;letter-spacing:.2em;padding-left:16px}
   .menu-btn{width:44px}
   .book-block{min-width:100px;padding:0 10px;font-size:12.5px;letter-spacing:.08em}
+  .rback{padding:11px 8px 11px 0;font-size:11px;letter-spacing:.04em;gap:3px}
+  .rback .arw{font-size:12px}
   .ritem{padding:11px 9px}
   .ritem .ri-name{font-size:13px}
 }
@@ -465,19 +475,22 @@ figure{margin:0}
 
   <!-- ===================== 객실 인덱스 (4개 방 전환) ===================== -->
   <nav class="rindex" id="rindex" aria-label="객실 선택">
-    <div class="wrap rindex-in">
-      <a class="ritem is-active" data-room-tab="jade" href="#jade" aria-current="true">
-        <span class="ri-name">201 Jade</span><span class="ri-time">아침</span>
-      </a>
-      <a class="ritem" data-room-tab="persimmon" href="#persimmon">
-        <span class="ri-name">202 Persimmon</span><span class="ri-time">오후</span>
-      </a>
-      <a class="ritem" data-room-tab="indigo" href="#indigo">
-        <span class="ri-name">203 Indigo</span><span class="ri-time">밤</span>
-      </a>
-      <a class="ritem" data-room-tab="plum" href="#plum">
-        <span class="ri-name">204 Plum</span><span class="ri-time">느림</span>
-      </a>
+    <div class="wrap rindex-wrap">
+      <a class="rback" href="index.html#rooms" aria-label="서울데이즈 객실 전체 보기"><span class="arw" aria-hidden="true">←</span> 전체</a>
+      <div class="rindex-in">
+        <a class="ritem is-active" data-room-tab="jade" href="#jade" aria-current="true">
+          <span class="ri-name">201 Jade</span><span class="ri-time">아침</span>
+        </a>
+        <a class="ritem" data-room-tab="persimmon" href="#persimmon">
+          <span class="ri-name">202 Persimmon</span><span class="ri-time">오후</span>
+        </a>
+        <a class="ritem" data-room-tab="indigo" href="#indigo">
+          <span class="ri-name">203 Indigo</span><span class="ri-time">밤</span>
+        </a>
+        <a class="ritem" data-room-tab="plum" href="#plum">
+          <span class="ri-name">204 Plum</span><span class="ri-time">느림</span>
+        </a>
+      </div>
     </div>
   </nav>
 
