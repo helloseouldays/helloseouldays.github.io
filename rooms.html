@@ -12,9 +12,19 @@
 <meta property="og:description" content="아침의 옥색, 오후의 테라코타, 밤의 남청색, 느림의 자주색. 종로3가 서울데이즈의 네 방 이야기." data-i18n-content="k4bd6f6ce">
 <meta property="og:url" content="https://helloseouldays.com/rooms.html">
 <link rel="canonical" href="https://helloseouldays.com/rooms.html">
-<!-- 웹폰트 — 4번 조합 (2026-12-17): 메인(index.html)과 같은 연결입니다. Pretendard Variable 하나로 제목·본문을 모두 씁니다. -->
+<!-- 웹폰트 — 3번 조합 (2026-12-17): 메인(index.html)과 같은 연결입니다. 제목 MaruBuri + Libre Baskerville · 본문 Pretendard Variable.
+     MaruBuri 600·700 은 공식 CSS 의 굵기별 패밀리명을 한 이름으로 이어 붙인 것(아래 <style>). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://hangeul.pstatic.net" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:"MaruBuri";font-style:normal;font-weight:600;font-display:swap;src:url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"MaruBuri";font-style:normal;font-weight:700;font-display:swap;src:url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2") format("woff2")}
+</style>
 <title data-i18n="meta.title">네 개의 방, 네 개의 시간 — 201 Jade · 202 Persimmon · 203 Indigo · 204 Plum | SEOUL DAYS</title>
 <!--
   SEOUL DAYS 객실 스토리 — 4개 방 챕터 (2026-12-16 · 한국어판)
@@ -60,8 +70,8 @@
   --indigo:#33406b;
   --plum:#7a4159;
   --cream:#fffaf0;
-  /* 4번 조합(2026-12-17) — 메인과 같은 토큰: 제목(--serif)도 본문(--sans)도 Pretendard Variable 하나입니다. */
-  --serif:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  /* 3번 조합(2026-12-17) — 메인과 같은 토큰: 영문 세리프 Libre Baskerville · 한글 MaruBuri · 본문 Pretendard Variable. */
+  --serif:"Libre Baskerville","MaruBuri","Pretendard Variable",Georgia,serif;
   --sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
   --pad:clamp(20px,4vw,48px);
   --maxw:1240px;
@@ -183,9 +193,8 @@ figure{margin:0}
 .rhero-back .arw{font-family:var(--sans);font-size:14px;color:var(--terra-light)}
 .rhero-text{text-align:center;padding-top:clamp(44px,9vh,110px)}
 .rhero-kicker{margin:0 0 16px;font-size:11.5px;font-weight:700;letter-spacing:.36em;text-indent:.06em;color:var(--terra-light);text-transform:uppercase}
-.rhero-title{font-family:var(--serif);font-weight:600;font-size:clamp(46px,7.8vw,100px);line-height:1.04;letter-spacing:.02em;margin:0 0 16px;color:var(--cream);text-shadow:0 2px 34px rgba(8,20,15,.34)}
-/* Pretendard 에는 진짜 이탤릭이 없어 가짜 기울임이 되므로 노멀 — 대신 자간을 조금 넓혀 인용문 결을 살립니다. */
-.rhero-quote{font-family:var(--serif);font-style:normal;font-weight:400;font-size:clamp(18px,2.1vw,26px);letter-spacing:.05em;line-height:1.55;margin:0;color:rgba(255,250,240,.96)}
+.rhero-title{font-family:var(--serif);font-weight:600;font-size:clamp(52px,9vw,116px);line-height:1.02;letter-spacing:.02em;margin:0 0 16px;color:var(--cream);text-shadow:0 2px 34px rgba(8,20,15,.34)}
+.rhero-quote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(18px,2.3vw,29px);letter-spacing:.04em;line-height:1.5;margin:0;color:rgba(255,250,240,.96)}
 
 /* ---------- 스펙 스트립 — 5칸 ---------- */
 .specs{background:var(--linen-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -414,9 +423,6 @@ figure{margin:0}
   .rhero-inner{padding-bottom:34px}
   .rhero-text{padding-top:38px}
   .rhero-kicker{letter-spacing:.28em;font-size:10.5px}
-  /* 4번(고딕)에서는 `202 Persimmon` 이 46px 로는 320·360px 폭에서 두 줄로 넘어갑니다(재어 봄: 46px 348px · 36px 273px).
-     작은 화면에서만 폭에 맞춰 줄여 한 줄을 지킵니다 — 320px 35px · 390px 43px. */
-  .rhero-title{font-size:clamp(30px,11vw,46px)}
   .rback{padding:12px 10px 12px 0;font-size:11.5px;letter-spacing:.06em;gap:4px}
   .ritem{padding:12px 11px;gap:5px}
   .ritem .ri-num{font-size:9.5px;letter-spacing:.1em}
