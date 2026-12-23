@@ -849,7 +849,7 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
             </p>
             <p data-i18n="kd0cd6d38">서울 중심인 종로에 위치해 외부 소음이나 진동이 있을 수 있으며, 같은 건물 3층에 노래방이 있어 저녁·밤에 소음이 날 수 있습니다. 전 객실에 귀마개를 준비해 두었습니다.</p>
           </div>
-          <a class="btn btn-cream btn-xl" data-book-link href="https://checkin.fillstory.com/FYKQD4M3/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="k1d03833a">201 Jade 예약하기</a>
+          <a class="btn btn-cream btn-xl" data-book-link data-room-book="jade" href="https://checkin.fillstory.com/FYKQD4M3/book?room=25d32c32-ee15-4cf7-b9a3-209160c0c2dd" target="_blank" rel="noopener" data-i18n="k1d03833a">201 Jade 예약하기</a>
           <p class="bookcta-small" data-i18n="k023bc084">체크인 15:00 · 체크아웃 11:00 · 예약 페이지로 이동합니다</p>
         </div>
       </div>
@@ -1231,7 +1231,7 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
             </p>
             <p data-i18n="kd0cd6d38">서울 중심인 종로에 위치해 외부 소음이나 진동이 있을 수 있으며, 같은 건물 3층에 노래방이 있어 저녁·밤에 소음이 날 수 있습니다. 전 객실에 귀마개를 준비해 두었습니다.</p>
           </div>
-          <a class="btn btn-cream btn-xl" data-book-link href="https://checkin.fillstory.com/FYKQD4M3/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="k46484573">202 Persimmon 예약하기</a>
+          <a class="btn btn-cream btn-xl" data-book-link data-room-book="persimmon" href="https://checkin.fillstory.com/FYKQD4M3/book?room=1073e775-94d9-4bb9-9081-173398f884c4" target="_blank" rel="noopener" data-i18n="k46484573">202 Persimmon 예약하기</a>
           <p class="bookcta-small" data-i18n="k023bc084">체크인 15:00 · 체크아웃 11:00 · 예약 페이지로 이동합니다</p>
         </div>
       </div>
@@ -1612,7 +1612,7 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
             </p>
             <p data-i18n="kd0cd6d38">서울 중심인 종로에 위치해 외부 소음이나 진동이 있을 수 있으며, 같은 건물 3층에 노래방이 있어 저녁·밤에 소음이 날 수 있습니다. 전 객실에 귀마개를 준비해 두었습니다.</p>
           </div>
-          <a class="btn btn-cream btn-xl" data-book-link href="https://checkin.fillstory.com/FYKQD4M3/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="k6acd984b">203 Indigo 예약하기</a>
+          <a class="btn btn-cream btn-xl" data-book-link data-room-book="indigo" href="https://checkin.fillstory.com/FYKQD4M3/book?room=4940f701-7456-4caa-943a-eadd05b26a81" target="_blank" rel="noopener" data-i18n="k6acd984b">203 Indigo 예약하기</a>
           <p class="bookcta-small" data-i18n="k023bc084">체크인 15:00 · 체크아웃 11:00 · 예약 페이지로 이동합니다</p>
         </div>
       </div>
@@ -1995,7 +1995,7 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
             </p>
             <p data-i18n="kd0cd6d38">서울 중심인 종로에 위치해 외부 소음이나 진동이 있을 수 있으며, 같은 건물 3층에 노래방이 있어 저녁·밤에 소음이 날 수 있습니다. 전 객실에 귀마개를 준비해 두었습니다.</p>
           </div>
-          <a class="btn btn-cream btn-xl" data-book-link href="https://checkin.fillstory.com/FYKQD4M3/book?ref=landing&amp;utm_source=stay" target="_blank" rel="noopener" data-i18n="k3dabaf9a">204 Plum 예약하기</a>
+          <a class="btn btn-cream btn-xl" data-book-link data-room-book="plum" href="https://checkin.fillstory.com/FYKQD4M3/book?room=cd7a8549-9c09-4ca7-98af-38a03362f8d9" target="_blank" rel="noopener" data-i18n="k3dabaf9a">204 Plum 예약하기</a>
           <p class="bookcta-small" data-i18n="k023bc084">체크인 15:00 · 체크아웃 11:00 · 예약 페이지로 이동합니다</p>
         </div>
       </div>
@@ -2118,7 +2118,13 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
   /* 해시로 들어왔을 때 브라우저가 임의로 스크롤을 복원하지 않게 한다. */
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 
-  var BOOKING_URL = "https://checkin.fillstory.com/FYKQD4M3/book?ref=landing&utm_source=stay";
+  var BOOKING_URL = "https://checkin.fillstory.com/FYKQD4M3/book?flow=date";
+  var BOOKING_URLS = {
+    jade: "https://checkin.fillstory.com/FYKQD4M3/book?room=25d32c32-ee15-4cf7-b9a3-209160c0c2dd",
+    persimmon: "https://checkin.fillstory.com/FYKQD4M3/book?room=1073e775-94d9-4bb9-9081-173398f884c4",
+    indigo: "https://checkin.fillstory.com/FYKQD4M3/book?room=4940f701-7456-4caa-943a-eadd05b26a81",
+    plum: "https://checkin.fillstory.com/FYKQD4M3/book?room=cd7a8549-9c09-4ca7-98af-38a03362f8d9"
+  };
 
   /* ---------- 4개국어 전환 (KO · EN · 中文 · 日本語) ----------
      번역 사전은 HTML 안의 script#i18n-data(type=application/json) 에 있다.
@@ -2248,11 +2254,12 @@ html[lang="zh-Hans"] body *,html[lang="ja"] body *{word-break:normal !important;
   };
   var ORDER = ["jade", "persimmon", "indigo", "plum"];
 
-  /* ---------- 예약 링크: 상수 한 곳으로 관리 ----------
-     외부 예약 페이지(BOOKING_URL)는 각 방 .bookcta 안의 「20X … 예약하기」 버튼([data-book-link])만 연다. */
+  /* ---------- 예약 링크: 객실별 상수 관리 ----------
+     외부 예약 페이지(BOOKING_URLS)는 각 방 .bookcta 안의 「20X … 예약하기」 버튼([data-book-link])만 연다. */
   var bookLinks = document.querySelectorAll("[data-book-link]");
   for (var i = 0; i < bookLinks.length; i++) {
-    bookLinks[i].setAttribute("href", BOOKING_URL);
+    var roomKey = bookLinks[i].getAttribute("data-room-book");
+    bookLinks[i].setAttribute("href", (roomKey && BOOKING_URLS[roomKey]) || BOOKING_URL);
     bookLinks[i].setAttribute("target", "_blank");
     bookLinks[i].setAttribute("rel", "noopener");
   }
