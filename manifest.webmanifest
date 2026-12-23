@@ -1,0 +1,17 @@
+{
+  "name": "SEOUL DAYS — 종로3가 프라이빗 호텔",
+  "short_name": "SEOUL DAYS",
+  "description": "서울 종로3가역 1분, 가족과 친구가 한 방에 함께 머무는 프라이빗 호텔 서울데이즈",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1526",
+  "theme_color": "#f6f2ea",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
