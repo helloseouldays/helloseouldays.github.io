@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f2ea">
+<meta name="description" content="서울데이즈 문 앞에서 시작하는 종로3가 동네 가이드 — 탑골공원, 익선동, 광장시장까지 도보 시간과 추천 코스.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEOUL DAYS">
+<meta property="og:title" content="종로3가 동네 가이드 — SEOUL DAYS">
+<meta property="og:description" content="서울데이즈 문 앞에서 시작하는 한옥, 시장, 옛 골목 이야기">
+<!-- 웹폰트 — helloseouldays.com과 같은 3번 조합: 제목 한글 MaruBuri + 영문 Libre Baskerville · 본문 Pretendard Variable -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://hangeul.pstatic.net" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:"MaruBuri";font-style:normal;font-weight:600;font-display:swap;src:url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"MaruBuri";font-style:normal;font-weight:700;font-display:swap;src:url("https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2") format("woff2")}
+
+/* ==========================================================================
+   SEOUL DAYS — 종로3가 동네 가이드 (한국어 미리보기)
+   색·글꼴 토큰은 helloseouldays.com(seouldays-landing/index.html)과 동일합니다.
+   ========================================================================== */
+:root{
+  --linen:#f6f2ea;
+  --linen-2:#efe8da;
+  --paper:#fbf8f1;
+  --ink:#1c3c31;
+  --ink-deep:#142b23;
+  --body:#4c4a41;
+  --muted:#8b8375;
+  --line:#dcd2c0;
+  --line-soft:#e8e0d1;
+  --terra:#b96548;
+  --terra-light:#e7c9a3;
+  --jade:#2e6a5e;
+  --persimmon:#b3583a;
+  --indigo:#33406b;
+  --plum:#7a4159;
+  --cream:#fffaf0;
+  --serif:"Libre Baskerville","MaruBuri","Pretendard Variable",Georgia,serif;
+  --sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  --pad:clamp(20px,4vw,48px);
+  --maxw:1180px;
+  --hdr-h:78px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hdr-h);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--linen);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.78;letter-spacing:-.005em;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.center{text-align:center}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-48px;z-index:300;padding:10px 16px;background:var(--ink);color:var(--cream);font-size:13px;transition:top .2s}
+.skip:focus{top:8px}
+
+/* ---------- 상단 고정 바 — helloseouldays.com(seouldays-landing/index.html)의 .hdr 와 같은 형태 · 글꼴 ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;height:var(--hdr-h);z-index:100;color:var(--cream);transition:background .3s,color .3s;background:linear-gradient(180deg,rgba(14,26,21,.42) 0%,rgba(14,26,21,0) 100%)}
+.hdr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line);opacity:0;transition:opacity .3s}
+.hdr.is-solid{background:rgba(246,242,234,.96);color:var(--ink);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hdr.is-solid::after{opacity:1}
+.hdr-in{height:100%;display:flex;align-items:stretch}
+.logo{display:flex;align-items:center;flex:none;padding:0 clamp(14px,2vw,32px);font-family:var(--serif);font-size:clamp(16px,1.6vw,19px);font-weight:600;letter-spacing:clamp(.18em,.25vw,.3em);white-space:nowrap}
+.nav{display:flex;align-items:center;gap:clamp(12px,2vw,32px);margin-left:auto;min-width:0}
+.nav a{position:relative;display:flex;align-items:center;height:100%;padding:0 2px;font-family:var(--serif);font-size:clamp(13px,1.3vw,15px);letter-spacing:.06em;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:2px;right:2px;bottom:22px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:hover::after,.nav a.is-active::after{transform:scaleX(1)}
+.hdr .lang{display:flex;align-items:center;gap:2px;align-self:center;margin:0 var(--pad) 0 clamp(14px,2vw,28px)}
+.hdr .lang span{font-size:12px;font-weight:600;letter-spacing:.04em;line-height:1;padding:6px 5px;color:currentColor;white-space:nowrap;box-shadow:inset 0 -1px 0 currentColor}
+.menu-btn{display:none;align-items:center;justify-content:center;width:52px;border:0;background:transparent;cursor:pointer;padding:0;margin:0 calc(var(--pad) - 14px) 0 auto}
+.menu-btn svg{width:24px;height:24px}
+.menu-btn .ic-x{display:none}
+.menu-btn[aria-expanded="true"] .ic-menu{display:none}
+.menu-btn[aria-expanded="true"] .ic-x{display:block}
+body.menu-open{overflow:hidden}
+
+/* 모바일 메뉴 패널 — helloseouldays.com .mpanel 과 동일 */
+.mpanel{position:fixed;inset:var(--hdr-h) 0 0 0;z-index:90;background:var(--linen);padding:14px var(--pad) 44px;overflow-y:auto;transform:translateY(-10px);opacity:0;visibility:hidden;transition:transform .28s ease,opacity .24s ease,visibility .28s}
+.mpanel.is-open{transform:none;opacity:1;visibility:visible}
+.mpanel a.mlink{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 2px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:22px;letter-spacing:.03em;color:var(--ink)}
+.mpanel a.mlink span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;color:var(--terra);font-weight:700}
+.mpanel a.mlink em{flex:1;font-style:normal}
+.mpanel a.mlink .arw{font-family:var(--sans);font-size:16px;color:var(--muted)}
+.mpanel a.mlink.is-active em{color:var(--terra)}
+.mpanel .mp-foot{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mpanel .lang{display:flex;align-items:center;gap:2px}
+.mpanel .lang span{font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1;color:var(--ink);padding:8px 6px;box-shadow:inset 0 -1px 0 currentColor}
+.mpanel .mp-note{font-size:12px;letter-spacing:.08em;color:var(--muted);margin:14px 0 0}
+/* 701px 이상은 좁은 PC 창에서도 상단 메뉴 5개 + KO 를 그대로 펼쳐 보여 줍니다(투명→린넨 스크롤 동작 유지). 700px 이하만 햄버거 메뉴 */
+@media (max-width:700px){
+  :root{--hdr-h:58px}
+  .nav,.hdr .lang{display:none}
+  .menu-btn{display:flex}
+  .hdr{background:rgba(246,242,234,.97);color:var(--ink);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .hdr::after{opacity:1}
+  .logo{padding-left:20px;font-size:17px;letter-spacing:.26em}
+}
+@media (min-width:701px){
+  .mpanel{display:none}
+}
+
+/* ---------- 공통 ---------- */
+.eyebrow{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--terra);margin:0 0 14px}
+.h2{font-family:var(--serif);font-weight:600;font-size:clamp(29px,4vw,46px);line-height:1.3;letter-spacing:.015em;margin:0 0 14px;color:var(--ink);word-break:keep-all}
+.lede{font-size:clamp(14.5px,1.2vw,16px);line-height:1.85;color:var(--body);margin:0 auto;max-width:600px;word-break:keep-all}
+.sec{padding:clamp(64px,8vw,116px) 0}
+.sec--tint{background:var(--linen-2)}
+.sec-head{max-width:680px;margin:0 auto clamp(30px,3.8vw,50px);text-align:center}
+.sec[id],.sub[id]{scroll-margin-top:14px}
+
+/* ---------- 히어로 — 깊은 숲색(#1c3c31) 표지 밴드, 아래 문 앞 지도와 확실히 구분 ---------- */
+.hero{position:relative;padding:calc(var(--hdr-h) + clamp(54px,6.4vw,96px)) 0 clamp(46px,5.2vw,82px);text-align:center;overflow:hidden;isolation:isolate;color:var(--cream);background:radial-gradient(ellipse 78% 66% at 50% 36%,#24493c 0%,rgba(36,73,60,0) 70%),var(--ink)}
+.hero::before{content:"";position:absolute;left:50%;top:46%;width:min(560px,80vw);aspect-ratio:1;border:1px solid rgba(246,242,234,.09);border-radius:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
+.hero::after{content:"";position:absolute;left:50%;top:46%;width:min(840px,118vw);aspect-ratio:1;border:1px solid rgba(246,242,234,.055);border-radius:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
+.hero .eyebrow{color:#e0a288}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5.4vw,68px);line-height:1.22;letter-spacing:.03em;margin:0 0 18px;color:var(--linen);word-break:keep-all}
+.hero-sub{max-width:620px;margin:0 auto 26px;font-family:var(--serif);font-size:clamp(16px,1.55vw,21px);line-height:1.75;letter-spacing:.01em;color:rgba(246,242,234,.82);word-break:keep-all}
+.hero-meta{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;letter-spacing:.06em;color:rgba(246,242,234,.65)}
+.hero-meta i{width:3px;height:3px;border-radius:50%;background:#d9a489;display:inline-block}
+.hero-down{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-top:38px;font-size:12px;letter-spacing:.18em;color:rgba(246,242,234,.86);transition:color .2s}
+.hero-down:hover{color:#e7c9a3}
+.hero-down-l{width:1px;height:38px;background:linear-gradient(180deg,#d9a489,rgba(217,164,137,0))}
+
+/* ---------- 01 문 앞 지도 (세로 눈금자) ---------- */
+.legend{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;max-width:720px;margin:0 auto clamp(20px,2.4vw,28px);padding:0;font-size:12px;letter-spacing:.03em;color:var(--body)}
+.legend li{display:inline-flex;align-items:center;gap:8px}
+.lg-dot{display:inline-block;width:9px;height:9px;border-radius:50%}
+.lg-dot--see{background:var(--ink)}
+.lg-dot--eat{border:1.5px solid var(--ink)}
+.lg-star{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--terra);color:var(--cream);font-size:9.5px;line-height:1}
+.ruler{list-style:none;max-width:720px;margin:0 auto;padding:0}
+.ruler-item{position:relative}
+.ruler-link{display:grid;grid-template-columns:52px 30px 1fr;align-items:center;min-height:46px}
+.ruler-link--home{cursor:default}
+.r-time{font-family:var(--serif);font-size:14.5px;font-weight:600;letter-spacing:.02em;text-align:right;padding-right:11px;color:var(--ink);font-variant-numeric:tabular-nums}
+.r-marker{position:relative;display:flex;align-items:center;justify-content:center;align-self:stretch}
+.r-marker::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line);transform:translateX(-50%)}
+.ruler-item:first-child .r-marker::before{top:50%}
+.ruler-item:last-child .r-marker::before{bottom:50%}
+.r-dot{position:relative;z-index:1;width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 4px var(--linen);transition:transform .2s}
+.r-dot--see{background:var(--ink)}
+.r-dot--eat{width:10px;height:10px;background:var(--linen);border:1.5px solid var(--ink)}
+.r-dot--home{width:13px;height:13px;background:var(--ink);box-shadow:0 0 0 4px var(--linen),0 0 0 5px rgba(28,60,49,.28)}
+.r-star{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--terra);color:var(--cream);font-size:10.5px;line-height:1;box-shadow:0 0 0 4px var(--linen);transition:transform .2s}
+.r-text{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;padding:7px 0;min-width:0}
+.r-name{font-family:var(--serif);font-size:clamp(15.5px,1.5vw,17.5px);font-weight:600;letter-spacing:.02em;color:var(--ink);line-height:1.4;transition:color .18s}
+.r-cat{font-size:11px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+a.ruler-link:hover .r-name,a.ruler-link:focus-visible .r-name{color:var(--terra)}
+a.ruler-link:hover .r-dot,a.ruler-link:hover .r-star{transform:scale(1.18)}
+.ruler-item--home .r-name{letter-spacing:.06em}
+.ruler-item--home .r-cat{color:var(--terra)}
+.ruler-note{margin:clamp(22px,2.6vw,30px) auto 0;max-width:560px;text-align:center;font-size:12.3px;line-height:1.7;color:var(--muted);letter-spacing:.01em;word-break:keep-all}
+
+/* ---------- 장소 카드 ---------- */
+.places-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(34px,4vw,56px) clamp(20px,2.4vw,34px)}
+.place{display:flex;flex-direction:column;scroll-margin-top:18px;min-width:0}
+.ph{position:relative;aspect-ratio:16/9;border:1px solid rgba(28,60,49,.14);background:linear-gradient(140deg,#efe6d5 0%,#e6d8c0 58%,#dccbae 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.ph::before{content:"";position:absolute;width:54%;aspect-ratio:1;border:1px solid rgba(28,60,49,.11);border-radius:50%}
+.ph::after{content:"";position:absolute;left:12px;right:12px;top:12px;bottom:12px;border:1px solid rgba(255,250,240,.52);pointer-events:none}
+.ph-name{position:relative;font-family:var(--serif);font-weight:600;font-size:clamp(15px,1.3vw,17.5px);letter-spacing:.08em;color:rgba(28,60,49,.54);text-align:center;padding:0 14px;line-height:1.4;word-break:keep-all}
+.ph-note{position:relative;font-size:10.5px;letter-spacing:.26em;color:rgba(139,131,117,.95)}
+/* 실사진(무료 라이선스) — 16:9 프레임에 꼭 채우고, 아래에 출처 캡션 */
+.ph--photo{display:block;background:#e6d8c0}
+.ph--photo::before,.ph--photo::after{display:none}
+.ph--photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.place-media{margin:0}
+.ph-cap{margin:8px 0 0;font-size:11px;line-height:1.5;letter-spacing:.02em;color:var(--muted);word-break:keep-all}
+.ph-cap a{color:inherit;border-bottom:1px solid rgba(139,131,117,.35);padding-bottom:1px;transition:color .2s,border-color .2s}
+.ph-cap a:hover,.ph-cap a:focus-visible{color:var(--terra);border-color:var(--terra)}
+.place:target .ph,.place:hover .ph{border-color:rgba(185,101,72,.75);box-shadow:0 18px 36px -28px rgba(28,60,49,.45)}
+.place:target .place-title{color:var(--terra)}
+.place-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:15px 0 2px}
+.place-title{font-family:var(--serif);font-weight:600;font-size:clamp(19px,1.55vw,22px);letter-spacing:.025em;line-height:1.35;margin:0;color:var(--ink);word-break:keep-all;transition:color .2s}
+.pick-mark{color:var(--terra);margin-right:5px;font-size:.82em;vertical-align:.06em}
+.place-walk{flex:none;font-family:var(--serif);font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--terra);white-space:nowrap}
+.place-kind{margin:0 0 9px;font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted)}
+.place-desc{margin:0 0 12px;font-size:14.2px;line-height:1.82;color:var(--body);word-break:keep-all}
+.place-facts{margin:0 0 15px;display:grid;gap:4px;font-size:12.4px;line-height:1.62;color:var(--muted)}
+.place-facts div{display:grid;grid-template-columns:32px 1fr;gap:7px}
+.place-facts dt{font-weight:700;font-size:10.5px;letter-spacing:.1em;color:var(--terra);padding-top:2px}
+.place-facts dd{margin:0;word-break:keep-all}
+.place-foot{margin-top:auto;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.map-btn{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 14px;border:1px solid rgba(28,60,49,.4);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.06em;line-height:1.2;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.map-btn:hover,.map-btn:focus-visible{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+
+/* 맛집·카페 하위 구역 */
+.sub + .sub{margin-top:clamp(56px,7vw,96px);padding-top:clamp(44px,5.4vw,72px);border-top:1px solid var(--line)}
+.sub-head{max-width:680px;margin:0 auto clamp(28px,3.4vw,44px);text-align:center}
+.sub-eyebrow{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.26em;color:var(--terra);text-transform:uppercase}
+.sub-title{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.8vw,34px);letter-spacing:.02em;line-height:1.3;margin:0 0 10px;color:var(--ink);word-break:keep-all}
+.title-star{color:var(--terra);font-size:.76em;vertical-align:.1em;margin-right:4px}
+.sub-lede{margin:0 auto;max-width:580px;font-size:14.3px;line-height:1.8;color:var(--body);word-break:keep-all}
+
+/* ---------- 04 추천 코스 ---------- */
+.course-feature{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,4vw,64px);background:var(--ink);color:var(--cream);padding:clamp(28px,4.2vw,58px)}
+.course-feature::before{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border:1px solid rgba(255,250,240,.13);border-radius:50%;z-index:-1;pointer-events:none}
+.course-feature::after{content:"";position:absolute;left:-110px;bottom:-130px;width:300px;height:300px;border:1px solid rgba(231,201,163,.14);border-radius:50%;z-index:-1;pointer-events:none}
+.course-cond{margin:0 0 12px;font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--terra);text-transform:uppercase}
+.course-feature .course-cond{color:var(--terra-light);letter-spacing:.18em}
+.course-title{font-family:var(--serif);font-weight:600;font-size:clamp(22px,2.2vw,28px);letter-spacing:.02em;line-height:1.35;margin:0 0 6px;color:var(--ink);word-break:keep-all}
+.cf-title{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3.2vw,42px);line-height:1.34;letter-spacing:.015em;margin:0;color:var(--cream);word-break:keep-all}
+.cf-en{margin:16px 0 0;font-family:var(--serif);font-style:italic;font-size:14px;letter-spacing:.02em;color:var(--terra-light);line-height:1.6}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{position:relative;counter-increment:step;padding:13px 0 13px 40px;border-bottom:1px solid var(--line-soft);font-size:14.6px;line-height:1.7;color:var(--body);word-break:keep-all}
+.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:15px;width:30px;font-family:var(--serif);font-size:12.5px;font-weight:600;color:var(--terra);letter-spacing:.08em}
+.steps li:last-child{border-bottom:0}
+.steps a{border-bottom:1px solid rgba(28,60,49,.28);padding-bottom:1px;transition:color .2s,border-color .2s}
+.steps a:hover{color:var(--terra);border-color:var(--terra)}
+.steps--light li{color:rgba(255,250,240,.9);border-bottom-color:rgba(255,250,240,.14);font-size:clamp(14.5px,1.25vw,16.5px)}
+.steps--light li::before{color:var(--terra-light)}
+.steps--light a{border-bottom-color:rgba(231,201,163,.45)}
+.steps--light a:hover{color:var(--terra-light);border-color:var(--terra-light)}
+.steps--light strong{font-weight:600;color:var(--cream);letter-spacing:.04em}
+.cf-note{margin:18px 0 0;padding:14px 16px;border-left:2px solid var(--terra-light);background:rgba(255,250,240,.06);font-size:13.5px;line-height:1.75;color:rgba(255,250,240,.85);word-break:keep-all}
+.courses-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.8vw,46px) clamp(24px,3.6vw,56px);margin-top:clamp(36px,4.6vw,60px)}
+.course{border-top:1px solid rgba(28,60,49,.28);padding-top:22px;min-width:0}
+.course .steps{margin-top:6px}
+
+/* ---------- 05 이용 안내 ---------- */
+.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(251,248,241,.55)}
+.info-block{padding:26px 24px 28px;border-left:1px solid var(--line);min-width:0}
+.info-block:first-child{border-left:0}
+.info-k{margin:0 0 14px;font-size:10.5px;font-weight:700;letter-spacing:.24em;color:var(--terra)}
+.times{display:flex;align-items:center;gap:22px}
+.time-col span{display:block;margin-bottom:2px;font-size:11.5px;letter-spacing:.16em;color:var(--muted)}
+.time-col strong{font-family:var(--serif);font-size:clamp(26px,2.6vw,34px);font-weight:600;letter-spacing:.04em;line-height:1.25;color:var(--ink)}
+.time-sep{width:1px;height:44px;background:var(--line)}
+.info-add{margin:10px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+.addr-line{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}
+.addr-text{margin:0;font-size:15.5px;font-weight:500;line-height:1.7;color:var(--ink);word-break:keep-all}
+.copy-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font-size:12.5px;font-weight:600;letter-spacing:.06em;line-height:1.2;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.copy-btn:hover,.copy-btn.is-done{background:var(--ink);color:var(--cream)}
+.copy-btn svg{width:15px;height:15px;flex:none}
+.info-mapbtns{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.subway-text{margin:0;font-size:14.5px;line-height:1.85;color:var(--body);word-break:keep-all}
+.info-cta{display:flex;justify-content:center;margin-top:clamp(34px,4vw,52px)}
+.cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 40px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);font-size:14px;font-weight:600;letter-spacing:.14em;line-height:1.2;transition:background .22s,transform .22s}
+.cta-btn:hover{background:var(--ink-deep);transform:translateY(-1px)}
+.cta-btn span{font-family:var(--serif);font-size:15px;letter-spacing:0}
+
+/* ---------- 푸터 · 토스트 ---------- */
+.foot{background:var(--ink-deep);color:rgba(255,250,240,.72);padding:42px 0 34px;font-size:13px;line-height:1.8}
+.foot-in{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:22px 48px}
+.foot-logo{margin:0 0 8px;font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.28em;color:var(--cream)}
+.foot-addr{margin:0;font-size:12.5px;line-height:1.8;color:rgba(255,250,240,.66)}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:12.5px;letter-spacing:.04em}
+.foot-links a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-copy{width:100%;margin:10px 0 0;padding-top:18px;border-top:1px solid rgba(255,250,240,.14);font-size:11.5px;letter-spacing:.08em;color:rgba(255,250,240,.46)}
+.toast{position:fixed;left:50%;bottom:28px;z-index:400;max-width:calc(100% - 40px);padding:12px 22px;border:1px solid rgba(255,250,240,.18);background:var(--ink);color:var(--cream);font-size:13.5px;letter-spacing:.03em;line-height:1.4;text-align:center;box-shadow:0 18px 42px -18px rgba(0,0,0,.55);opacity:0;transform:translate(-50%,10px);pointer-events:none;transition:opacity .22s,transform .22s}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 반응형 ---------- */
+@media (max-width:980px){
+  .places-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .course-feature{grid-template-columns:1fr;gap:26px}
+  .info-grid{grid-template-columns:1fr}
+  .info-block{border-left:0;padding:22px 4px 24px}
+  .info-block + .info-block{border-top:1px solid var(--line)}
+}
+@media (max-width:720px){
+  .courses-grid{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:640px){
+  .places-grid{grid-template-columns:1fr;gap:40px}
+  .hero::before,.hero::after{display:none}
+  .hero-meta{flex-direction:column;gap:2px}
+  .hero-meta i{display:none}
+  .foot-in{flex-direction:column}
+}
+@media (max-width:380px){
+  .logo{font-size:15px;letter-spacing:.2em;padding-left:16px}
+  .menu-btn{width:44px}
+  .ruler-link{grid-template-columns:46px 28px 1fr}
+  .r-time{padding-right:8px;font-size:13.5px}
+  .r-text{gap:2px 8px}
+  .cta-btn{padding:14px 26px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+}
+
+</style>
+<title>종로3가 동네 가이드 — SEOUL DAYS</title>
+<!--
+  SEOUL DAYS 동네 가이드 · 한국어 미리보기 (2026-12-26)
+  · 로컬 미리보기용 단일 HTML입니다. 아직 실서비스(helloseouldays.com)에는 올리지 않습니다.
+  · 색·글꼴 토큰은 seouldays-landing/index.html(실서비스 메인)과 같습니다.
+  · 사진은 모두 자리표시자(.ph)예요. 실사진이 오면 .ph 안에 <img>를 넣거나 img/ 폴더로 나누면 됩니다.
+  · 지도 버튼은 장소 카드마다 N 지도(네이버 지도 검색)·G 지도(Google 지도) 두 개씩 나란히 둡니다.
+  · 볼거리 9곳은 위키미디어 커먼즈의 무료 라이선스 사진(출처 캡션 포함)을 쓰고, 나머지 맛집·카페는 사진 자리표시자입니다.
+  · 도보 시간은 종로 111-1 기준 카카오맵 도보 시간입니다.
+-->
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- ===================== 상단 고정 바 — helloseouldays.com(.hdr)과 같은 형태 ===================== -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="https://helloseouldays.com/" aria-label="SEOUL DAYS — 메인으로">SEOUL DAYS</a>
+
+    <nav class="nav" aria-label="동네 가이드 메뉴">
+      <a href="#map" data-nav="map">문 앞 지도</a>
+      <a href="#walk" data-nav="walk">볼거리</a>
+      <a href="#eat" data-nav="eat">맛집·카페</a>
+      <a href="#courses" data-nav="courses">추천 코스</a>
+      <a href="#info" data-nav="info">이용 안내</a>
+    </nav>
+
+    <div class="lang" role="group" aria-label="언어">
+      <span title="한국어판 미리보기" aria-label="언어: 한국어">KO</span>
+    </div>
+
+    <button type="button" class="menu-btn" id="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mpanel">
+      <svg class="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- 모바일 메뉴 패널 -->
+<div class="mpanel" id="mpanel" aria-hidden="true">
+  <nav aria-label="모바일 메뉴">
+    <a class="mlink" href="#map" data-nav="map"><span>01</span><em>문 앞 지도</em><span class="arw" aria-hidden="true">→</span></a>
+    <a class="mlink" href="#walk" data-nav="walk"><span>02</span><em>볼거리</em><span class="arw" aria-hidden="true">→</span></a>
+    <a class="mlink" href="#eat" data-nav="eat"><span>03</span><em>맛집·카페</em><span class="arw" aria-hidden="true">→</span></a>
+    <a class="mlink" href="#courses" data-nav="courses"><span>04</span><em>추천 코스</em><span class="arw" aria-hidden="true">→</span></a>
+    <a class="mlink" href="#info" data-nav="info"><span>05</span><em>이용 안내</em><span class="arw" aria-hidden="true">→</span></a>
+  </nav>
+  <div class="mp-foot">
+    <div class="lang" role="group" aria-label="언어 (모바일)">
+      <span>KO</span>
+    </div>
+  </div>
+  <p class="mp-note">종로 한가운데, 서울데이즈 문 앞에서 걸어서 닿는 24곳.</p>
+</div>
+
+<main id="main">
+
+  <!-- ===================== 히어로 ===================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">SEOUL DAYS · JONGNO 3-GA NEIGHBORHOOD</p>
+      <h1 id="hero-title">종로3가 동네 가이드</h1>
+      <p class="hero-sub">서울데이즈 문 앞에서 시작하는 한옥, 시장, 옛 골목 이야기</p>
+      <p class="hero-meta"><span>서울 종로구 종로 111-1, 2층</span><i aria-hidden="true"></i><span>걸어서 닿는 24곳</span><i aria-hidden="true"></i><span>추천 코스 5개</span></p>
+      <a class="hero-down" href="#map"><span>문 앞 지도부터 보기</span><span class="hero-down-l" aria-hidden="true"></span></a>
+    </div>
+  </section>
+
+  <!-- ===================== 01 문 앞 지도 ===================== -->
+  <section class="sec sec-map" id="map" aria-labelledby="map-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">01 · FROM OUR DOOR</p>
+        <h2 class="h2" id="map-title">문 앞 지도</h2>
+        <p class="lede">서울데이즈 문을 열고 나가면, 걸어서 닿는 24곳. 가까운 곳부터 차례로 늘어놓았어요. 이름을 누르면 그 장소의 카드로 바로 내려갑니다.</p>
+      </header>
+
+      <ul class="legend" aria-label="표시 안내">
+        <li><span class="lg-dot lg-dot--see" aria-hidden="true"></span>볼거리·산책</li>
+        <li><span class="lg-dot lg-dot--eat" aria-hidden="true"></span>동네 대표 맛집·카페</li>
+        <li><span class="lg-star" aria-hidden="true">★</span>주인장 추천</li>
+      </ul>
+
+      <ol class="ruler" aria-label="서울데이즈 문 앞에서 도보 시간 순 지도">
+      <li class="ruler-item ruler-item--home">
+        <div class="ruler-link ruler-link--home">
+          <span class="r-time" aria-hidden="true"></span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--home"></span></span>
+          <span class="r-text"><span class="r-name">서울데이즈</span><span class="r-cat">종로 111-1 · 2층 · 출발점</span></span>
+        </div>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-tapgol">
+          <span class="r-time">3분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">탑골공원</span><span class="r-cat">볼거리·산책 · 0.2km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-samhae">
+          <span class="r-time">4분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--eat"></span></span>
+          <span class="r-text"><span class="r-name">삼해집</span><span class="r-cat">동네 대표 · 0.2km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-daeryeon">
+          <span class="r-time">5분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">대련집</span><span class="r-cat">주인장 추천 · 0.3km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-yujin">
+          <span class="r-time">6분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--eat"></span></span>
+          <span class="r-text"><span class="r-name">유진식당</span><span class="r-cat">동네 대표 · 0.4km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-ikseon">
+          <span class="r-time">7분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">익선동 한옥거리</span><span class="r-cat">볼거리·산책 · 0.4km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-nakwon">
+          <span class="r-time">8분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">낙원상가</span><span class="r-cat">볼거리·산책 · 0.5km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-cheonggye">
+          <span class="r-time">8분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">청계천 (관수교)</span><span class="r-cat">볼거리·산책 · 0.5km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-pocha">
+          <span class="r-time">8분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--eat"></span></span>
+          <span class="r-text"><span class="r-name">종로3가 포장마차거리</span><span class="r-cat">동네 대표 · 0.5km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-amdwaeji">
+          <span class="r-time">8분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">암돼지 오양식관</span><span class="r-cat">주인장 추천 · 0.5km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-ilmi">
+          <span class="r-time">8분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">일미식당</span><span class="r-cat">주인장 추천 · 0.5km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-chanyang">
+          <span class="r-time">9분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--eat"></span></span>
+          <span class="r-text"><span class="r-name">찬양집</span><span class="r-cat">동네 대표 · 0.6km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-seosunra">
+          <span class="r-time">12분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">서순라길</span><span class="r-cat">볼거리·산책 · 0.7km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-cheongsudang">
+          <span class="r-time">12분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">청수당 베이커리</span><span class="r-cat">주인장 추천 · 0.7km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-seoyangmyeonok">
+          <span class="r-time">12분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">서양면옥 서순라길점</span><span class="r-cat">주인장 추천 · 0.8km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-ssamzigil">
+          <span class="r-time">13분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">인사동 쌈지길</span><span class="r-cat">볼거리·산책 · 0.8km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-horangi">
+          <span class="r-time">14분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--eat"></span></span>
+          <span class="r-text"><span class="r-name">호랑이카페</span><span class="r-cat">동네 대표 · 0.8km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-jongmyo">
+          <span class="r-time">14분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">종묘</span><span class="r-cat">볼거리·산책 · 0.9km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-baekbujang">
+          <span class="r-time">14분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">백부장집 닭한마리 본관</span><span class="r-cat">주인장 추천 · 0.9km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-gwangjang">
+          <span class="r-time">15분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">광장시장</span><span class="r-cat">볼거리·산책 · 0.9km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-imun">
+          <span class="r-time">15분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">이문설농탕</span><span class="r-cat">주인장 추천 · 0.9km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-nampo">
+          <span class="r-time">19분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">남포면옥</span><span class="r-cat">주인장 추천 · 1.1km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item">
+        <a class="ruler-link" href="#p-changdeok">
+          <span class="r-time">22분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-dot r-dot--see"></span></span>
+          <span class="r-text"><span class="r-name">창덕궁</span><span class="r-cat">볼거리·산책 · 1.3km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-choryuhyang">
+          <span class="r-time">22분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">초류향</span><span class="r-cat">주인장 추천 · 1.3km</span></span>
+        </a>
+      </li>
+      <li class="ruler-item ruler-item--pick">
+        <a class="ruler-link" href="#p-hwamok">
+          <span class="r-time">25분</span>
+          <span class="r-marker" aria-hidden="true"><span class="r-star">★</span></span>
+          <span class="r-text"><span class="r-name">화목순대국 광화문1호점</span><span class="r-cat">주인장 추천 · 1.5km</span></span>
+        </a>
+      </li>
+      </ol>
+
+      <p class="ruler-note">카카오맵 도보 기준 대략적인 시간이에요. 신호와 골목길에 따라 조금씩 달라질 수 있어요.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 02 볼거리 · 산책 ===================== -->
+  <section class="sec sec--tint sec-walk" id="walk" aria-labelledby="walk-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">02 · WALK &amp; SEE</p>
+        <h2 class="h2" id="walk-title">볼거리 · 산책</h2>
+        <p class="lede">궁궐과 골목, 시장까지. 서울데이즈 문 앞에서 걸어서 닿는 볼거리 아홉 곳이에요.</p>
+      </header>
+      <div class="places-grid">
+      <article class="place" id="p-tapgol">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/tapgol.jpg" alt="탑골공원 팔각정 — 단청으로 단장한 정자와 돌계단" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Tapgol_Pavilion_Park_0094-06.JPG" target="_blank" rel="noopener">사진: Steve46814 · CC BY-SA 3.0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">탑골공원</h3>
+          <span class="place-walk">도보 3분 · 0.2km</span>
+        </div>
+        <p class="place-desc">서울데이즈에서 가장 가까운 공원. 원각사지 십층석탑과 팔각정이 있는 작은 숲이라 잠깐 들어가 쉬거나 아침 산책을 시작하기 좋아요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 종로 99</dd></div>
+          <div><dt>시간</dt><dd>매일 09:00–17:00 (3~10월은 18:00까지) · 연중무휴</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%ED%83%91%EA%B3%A8%EA%B3%B5%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%2099" target="_blank" rel="noopener" aria-label="탑골공원 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=8142343066973561628" target="_blank" rel="noopener" aria-label="탑골공원 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-ikseon">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/ikseon.jpg" alt="익선동 한옥거리 — 기와지붕 한옥과 청록색 외벽, 골목" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Ikseon-dong_%EC%9D%B5%EC%84%A0%EB%8F%99_October_1_2020_2.jpg" target="_blank" rel="noopener">사진: S h y numis · CC BY-SA 4.0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">익선동 한옥거리</h3>
+          <span class="place-walk">도보 7분 · 0.4km</span>
+        </div>
+        <p class="place-desc">1920년대 도시한옥이 골목째 남아 있는 동네. 좁은 한옥 골목마다 카페와 식당, 작은 가게가 들어차 저녁 불빛이 예뻐요. 15~20분이면 슥 한 바퀴 돌 수 있습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 돈화문로11가길 17 (익선동)</dd></div>
+          <div><dt>시간</dt><dd>골목은 상시 개방 · 가게는 대개 10:00~21:00 무렵 (점포별 상이)</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%ED%95%9C%EC%98%A5%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC" target="_blank" rel="noopener" aria-label="익선동 한옥거리 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=13253676567885534167" target="_blank" rel="noopener" aria-label="익선동 한옥거리 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-nakwon">
+        <div class="ph" role="img" aria-label="낙원상가 사진 자리 — 사진 준비 중">
+          <span class="ph-name">낙원상가</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h3 class="place-title">낙원상가</h3>
+          <span class="place-walk">도보 8분 · 0.5km</span>
+        </div>
+        <p class="place-desc">기타와 드럼, 빈티지 오디오가 층마다 빼곡한 낙원악기상가. 구경만 해도 재미있고, 비 오는 날 실내 코스로도 좋아요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 삼일대로 428</dd></div>
+          <div><dt>시간</dt><dd>월~토 10:00–19:30 · 일요일은 일부 매장만 영업</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EB%82%99%EC%9B%90%EC%95%85%EA%B8%B0%EC%83%81%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C%20428" target="_blank" rel="noopener" aria-label="낙원상가 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=645761434962684109" target="_blank" rel="noopener" aria-label="낙원상가 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-cheonggye">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/cheonggye.jpg" alt="청계천 — 도심 빌딩 사이로 흐르는 물길과 산책로, 나무들" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Seoul,_Jongno_District,_Cheonggyecheon.jpg" target="_blank" rel="noopener">사진: Dr. Thomas Liptak · CC BY-SA 4.0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">청계천 (관수교)</h3>
+          <span class="place-walk">도보 8분 · 0.5km</span>
+        </div>
+        <p class="place-desc">청계천 물길이 종로를 가로지르는 자리. 관수교에 서면 물 위로 도심 빌딩이 비치고, 저녁에는 산책하는 사람들과 불빛이 어우러져요. 익선동·광장시장과 이어 걷기 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 장사동 91-1 (관수교)</dd></div>
+          <div><dt>시간</dt><dd>상시 개방</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%B2%AD%EA%B3%84%EC%B2%9C%20%EA%B4%80%EC%88%98%EA%B5%90%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC" target="_blank" rel="noopener" aria-label="청계천 (관수교) N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=13496458481802917324" target="_blank" rel="noopener" aria-label="청계천 (관수교) G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-seosunra">
+        <div class="ph" role="img" aria-label="서순라길 사진 자리 — 사진 준비 중">
+          <span class="ph-name">서순라길</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h3 class="place-title">서순라길</h3>
+          <span class="place-walk">도보 12분 · 0.7km</span>
+        </div>
+        <p class="place-desc">종묘 서쪽 돌담을 따라 800m 이어지는 길. 조선시대 순라꾼이 밤마다 돌던 길에서 이름을 따왔고, 지금은 작은 카페와 공방이 담장 아래 나란히 앉아 있어요. 해 질 무렵이 특히 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 서순라길 일대</dd></div>
+          <div><dt>시간</dt><dd>상시 개방 · 카페·공방은 점포별 영업시간</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%84%9C%EC%88%9C%EB%9D%BC%EA%B8%B8%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC" target="_blank" rel="noopener" aria-label="서순라길 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=7443158775793576385" target="_blank" rel="noopener" aria-label="서순라길 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-ssamzigil">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/ssamzigil.jpg" alt="인사동 쌈지길 — 나선형으로 이어지는 층마다의 공방과 상점, 가운데 마당" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:%EC%8C%88%EC%A7%80%EA%B8%B8.jpg" target="_blank" rel="noopener">사진: Tmannya · CC BY-SA 3.0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">인사동 쌈지길</h3>
+          <span class="place-walk">도보 13분 · 0.8km</span>
+        </div>
+        <p class="place-desc">인사동 한가운데의 공예 쇼핑몰. 나선형으로 천천히 올라가며 공방과 공예품, 카페를 구경하는 구조예요. 지붕이 있어 비가 와도 우산 없이 둘러볼 수 있습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 인사동길 44</dd></div>
+          <div><dt>시간</dt><dd>매일 10:30–20:30 · 설·추석 당일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%9D%B8%EC%82%AC%EB%8F%99%20%EC%8C%88%EC%A7%80%EA%B8%B8%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9D%B8%EC%82%AC%EB%8F%99%EA%B8%B8%2044" target="_blank" rel="noopener" aria-label="인사동 쌈지길 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=9104350961053911688" target="_blank" rel="noopener" aria-label="인사동 쌈지길 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-jongmyo">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/jongmyo.jpg" alt="종묘 정전 — 가을 하늘 아래 길게 뻗은 전각과 넓은 박석 마당" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Jeongjeon,_Jongmyo_(Autumn,_2012).jpg" target="_blank" rel="noopener">사진: 문화재청 · KOGL Type 1 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">종묘</h3>
+          <span class="place-walk">도보 14분 · 0.9km</span>
+        </div>
+        <p class="place-desc">조선 왕과 왕비의 신위를 모신 사당. 하늘을 향해 길게 뻗은 신도와 울창한 숲이 다른 궁궐과 전혀 다른 고요함을 줍니다. 월·목·금은 해설사와 함께하는 시간제 관람이에요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 종로 157</dd></div>
+          <div><dt>시간</dt><dd>09:00–17:30 (입장 마감 16:30, 11~1월) · 화요일 휴관 · 월·목·금은 시간제 관람</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%A2%85%EB%AC%98%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20157" target="_blank" rel="noopener" aria-label="종묘 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=2657082008502985043" target="_blank" rel="noopener" aria-label="종묘 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-gwangjang">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/gwangjang.jpg" alt="광장시장 — 만국기 아래 먹자골목을 가득 채운 사람들과 음식 노점" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_02.jpg" target="_blank" rel="noopener">사진: Bgag · CC0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">광장시장</h3>
+          <span class="place-walk">도보 15분 · 0.9km</span>
+        </div>
+        <p class="place-desc">빈대떡과 꼬마김밥, 육회가 골목마다 이어지는 서울의 대표 시장. 먹자골목은 밤 11시까지 열려 있고, 시장 본관은 저녁 6시 무렵 닫아요. 포장해 와서 SEOUL TABLE에서 먹기 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 창경궁로 88</dd></div>
+          <div><dt>시간</dt><dd>먹자골목 매일 09:00–23:00 · 시장 본관 월~토 09:00–18:00 (일요일 휴무)</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%B0%BD%EA%B2%BD%EA%B6%81%EB%A1%9C%2088" target="_blank" rel="noopener" aria-label="광장시장 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=15444711502569316164" target="_blank" rel="noopener" aria-label="광장시장 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-changdeok">
+        <figure class="place-media">
+          <div class="ph ph--photo"><img src="img/changdeok.jpg" alt="창덕궁 인정전 — 한복 입은 관람객과 파란 하늘 아래 전각" width="960" height="540" loading="lazy" decoding="async"></div>
+          <figcaption class="ph-cap"><a href="https://commons.wikimedia.org/wiki/File:Seoul,_Jongno_District,_Changdeokgung_Palace_(Injeongjeon).jpg" target="_blank" rel="noopener">사진: Dr. Thomas Liptak · CC BY-SA 4.0 · Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="place-head">
+          <h3 class="place-title">창덕궁</h3>
+          <span class="place-walk">도보 22분 · 1.3km</span>
+        </div>
+        <p class="place-desc">유네스코 세계유산에 등재된 조선의 궁궐. 자연 지형을 그대로 살린 낮은 전각과 후원의 숲이 인상적이에요. 후원(비원)은 시간제 관람이라 예약·회차를 확인하고 가세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 율곡로 99</dd></div>
+          <div><dt>시간</dt><dd>09:00–17:30 (입장 마감 16:30, 11~1월) · 월요일 휴관</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%B0%BD%EB%8D%95%EA%B6%81%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A8%EA%B3%A1%EB%A1%9C%2099" target="_blank" rel="noopener" aria-label="창덕궁 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=18386345253664084072" target="_blank" rel="noopener" aria-label="창덕궁 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      </div>
+      <p class="ruler-note">방문 전 지도 앱에서 영업시간·휴무일을 한 번 더 확인해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 03 맛집 · 카페 ===================== -->
+  <section class="sec sec-eat" id="eat" aria-labelledby="eat-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">03 · EAT &amp; CAFE</p>
+        <h2 class="h2" id="eat-title">맛집 · 카페</h2>
+        <p class="lede">처음 오셨다면 누구나 좋아하는 동네 대표부터, 조금 더 깊이 들어가고 싶다면 주인장 추천까지.</p>
+      </header>
+
+      <div class="sub sub--local" id="eat-local">
+        <div class="sub-head">
+          <p class="sub-eyebrow">NEIGHBORHOOD FAVORITES</p>
+          <h3 class="sub-title">누구나 좋아하는 동네 대표</h3>
+          <p class="sub-lede">종로에서 오래 사랑받아 온 노포와 대표 가게 다섯 곳. 처음 오셨다면 여기부터 골라 보세요.</p>
+        </div>
+        <div class="places-grid">
+      <article class="place" id="p-samhae">
+        <div class="ph" role="img" aria-label="삼해집 사진 자리 — 사진 준비 중">
+          <span class="ph-name">삼해집</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title">삼해집</h4>
+          <span class="place-walk">도보 4분 · 0.2km</span>
+        </div>
+        <p class="place-kind">굴보쌈</p>
+        <p class="place-desc">종로 보쌈골목의 노포. 부드럽게 삶은 보쌈에 무김치를 곁들이고, 겨울이면 통통한 굴을 올린 굴보쌈이 제철이에요. 보쌈을 시키면 감자탕이 함께 나와요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 수표로20길 16-15</dd></div>
+          <div><dt>시간</dt><dd>매일 10:30–02:00 · 명절 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%82%BC%ED%95%B4%EC%A7%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%88%98%ED%91%9C%EB%A1%9C20%EA%B8%B8%2016-15" target="_blank" rel="noopener" aria-label="삼해집 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=17278599719208869753" target="_blank" rel="noopener" aria-label="삼해집 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-yujin">
+        <div class="ph" role="img" aria-label="유진식당 사진 자리 — 사진 준비 중">
+          <span class="ph-name">유진식당</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title">유진식당</h4>
+          <span class="place-walk">도보 6분 · 0.4km</span>
+        </div>
+        <p class="place-kind">평양냉면 · 돼지수육</p>
+        <p class="place-desc">종로17길의 오래된 평양냉면집. 슴슴한 육수에 메밀면이 담백하고, 삶은 돼지수육과 녹두지짐을 곁들이기 좋아요. 월요일과 화요일은 쉬니 요일을 챙겨 가세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 종로17길 40</dd></div>
+          <div><dt>시간</dt><dd>수~일 11:30–21:00 (브레이크 14:30–16:00) · 월·화 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%9C%A0%EC%A7%84%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C17%EA%B8%B8%2040" target="_blank" rel="noopener" aria-label="유진식당 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=17708904097675174832" target="_blank" rel="noopener" aria-label="유진식당 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-pocha">
+        <div class="ph" role="img" aria-label="종로3가 포장마차거리 사진 자리 — 사진 준비 중">
+          <span class="ph-name">종로3가 포장마차거리</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title">종로3가 포장마차거리</h4>
+          <span class="place-walk">도보 8분 · 0.5km</span>
+        </div>
+        <p class="place-kind">야장</p>
+        <p class="place-desc">낙원상가에서 묘동사거리까지 약 250m, 해가 지면 천막이 줄지어 서는 야장 거리. 닭발·계란말이·우동 같은 골목 안주가 저녁부터 새벽까지 이어집니다. 연말·할로윈 기간에는 운영을 쉬는 날이 있을 수 있어요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 돈화문로11길 (낙원상가~묘동사거리)</dd></div>
+          <div><dt>시간</dt><dd>18:00–04:00 (2026년 9월 종로구 기준) · 17시 무렵부터 천막 설치</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%A2%85%EB%A1%9C3%EA%B0%80%20%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8%EA%B1%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC" target="_blank" rel="noopener" aria-label="종로3가 포장마차거리 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=15924068952569644899" target="_blank" rel="noopener" aria-label="종로3가 포장마차거리 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-chanyang">
+        <div class="ph" role="img" aria-label="찬양집 사진 자리 — 사진 준비 중">
+          <span class="ph-name">찬양집</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title">찬양집</h4>
+          <span class="place-walk">도보 9분 · 0.6km</span>
+        </div>
+        <p class="place-kind">해물칼국수</p>
+        <p class="place-desc">1965년부터 자리를 지켜온 해물칼국수 노포. 얼큰하고 시원한 국물에 해물이 넉넉하고, 고기만두를 함께 시키기 좋아요. 일요일은 쉬어요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 돈화문로11다길 5</dd></div>
+          <div><dt>시간</dt><dd>월~토 10:00–21:00 · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%B0%AC%EC%96%91%EC%A7%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EB%8F%88%ED%99%94%EB%AC%B8%EB%A1%9C11%EB%8B%A4%EA%B8%B8%205" target="_blank" rel="noopener" aria-label="찬양집 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=10067036625365417450" target="_blank" rel="noopener" aria-label="찬양집 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place" id="p-horangi">
+        <div class="ph" role="img" aria-label="호랑이카페 사진 자리 — 사진 준비 중">
+          <span class="ph-name">호랑이카페</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title">호랑이카페</h4>
+          <span class="place-walk">도보 14분 · 0.8km</span>
+        </div>
+        <p class="place-kind">세운상가 라떼</p>
+        <p class="place-desc">을지로 대림상가 바깥쪽 3층, 계단을 올라가야 만나는 작은 카페. 시그니처 ‘호랑이 라떼’가 유명하고, 오래된 상가 골목 사이에서 한숨 돌리기 좋아요. 일요일과 월요일은 쉬어요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 중구 을지로 157 대림상가 3층 (바깥쪽 3층)</dd></div>
+          <div><dt>시간</dt><dd>화~토 11:00–18:00 (라스트오더 17:30) · 일·월 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%ED%98%B8%EB%9E%91%EC%9D%B4%EC%B9%B4%ED%8E%98%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9D%84%EC%A7%80%EB%A1%9C%20157" target="_blank" rel="noopener" aria-label="호랑이카페 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=16508714765003110340" target="_blank" rel="noopener" aria-label="호랑이카페 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+        </div>
+      </div>
+
+      <div class="sub sub--picks" id="eat-host">
+        <div class="sub-head">
+          <p class="sub-eyebrow">HOST'S PICK</p>
+          <h3 class="sub-title"><span class="title-star" aria-hidden="true">★</span> 주인장 추천</h3>
+          <p class="sub-lede">서울데이즈 주인장님이 직접 고른 열 곳. 동네 대표와는 또 다른, 주인장만의 종로 단골 리스트예요.</p>
+        </div>
+        <div class="places-grid">
+      <article class="place place--pick" id="p-daeryeon">
+        <div class="ph" role="img" aria-label="대련집 사진 자리 — 사진 준비 중">
+          <span class="ph-name">대련집</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>대련집</h4>
+          <span class="place-walk">도보 5분 · 0.3km</span>
+        </div>
+        <p class="place-kind">칼국수 · 생배추보쌈</p>
+        <p class="place-desc">관수동 골목의 사골 칼국수 노포. 깊은 사골국물에 부드러운 면발을 담은 칼국수와, 아삭한 생배추를 곁들인 생배추보쌈이 함께 대표 메뉴예요. 파전 한 장 곁들이기 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 종로16길 37</dd></div>
+          <div><dt>시간</dt><dd>11:00–21:30 (브레이크 14:30–17:00) · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EB%8C%80%EB%A0%A8%EC%A7%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C16%EA%B8%B8%2037" target="_blank" rel="noopener" aria-label="대련집 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=15899954219586710883&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="대련집 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-amdwaeji">
+        <div class="ph" role="img" aria-label="암돼지 오양식관 사진 자리 — 사진 준비 중">
+          <span class="ph-name">암돼지 오양식관</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>암돼지 오양식관</h4>
+          <span class="place-walk">도보 8분 · 0.5km</span>
+        </div>
+        <p class="place-kind">암돼지 오겹살 · 김치두루찌개</p>
+        <p class="place-desc">인사동 YMCA 별관 지하의 넓고 쾌적한 암돼지 고기집. 국내산 1등급 암돼지 오겹살·목살과, 공기밥 무제한인 김치두루찌개·계란말이가 함께 인기예요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 종로11길 11 YMCA별관 지하 1층</dd></div>
+          <div><dt>시간</dt><dd>평일 11:00–22:00 / 토 11:00–21:00 · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%95%94%EB%8F%BC%EC%A7%80%20%EC%98%A4%EC%96%91%EC%8B%9D%EA%B4%80%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C11%EA%B8%B8%2011" target="_blank" rel="noopener" aria-label="암돼지 오양식관 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=9456314183002754017&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="암돼지 오양식관 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-ilmi">
+        <div class="ph" role="img" aria-label="일미식당 사진 자리 — 사진 준비 중">
+          <span class="ph-name">일미식당</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>일미식당</h4>
+          <span class="place-walk">도보 8분 · 0.5km</span>
+        </div>
+        <p class="place-kind">제육볶음 · 청국장 백반</p>
+        <p class="place-desc">낙원악기상가 지하 1층에 숨은 집밥 백반집. 담백한 청국장찌개백반과 불향 가득한 제육볶음백반이 대표 메뉴예요. 악기상가 구경하다 점심 들르기 딱 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 삼일대로 428 낙원악기상가 지하 1층 148호</dd></div>
+          <div><dt>시간</dt><dd>11:00–20:00 · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%9D%BC%EB%AF%B8%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C%20428" target="_blank" rel="noopener" aria-label="일미식당 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=15466651122922391627&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="일미식당 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-cheongsudang">
+        <div class="ph" role="img" aria-label="청수당 베이커리 사진 자리 — 사진 준비 중">
+          <span class="ph-name">청수당 베이커리</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>청수당 베이커리</h4>
+          <span class="place-walk">도보 12분 · 0.7km</span>
+        </div>
+        <p class="place-kind">익선동 한옥 디저트카페 (수플레 · 말차)</p>
+        <p class="place-desc">익선동 한옥을 여러 채 이어 만든 대형 베이커리 카페. 대나무 숲을 품은 한옥 마당이 인상적이고, 오리지널 수플레 카스텔라와 말차 프로마주 케이크가 대표 메뉴예요. 디저트는 17:40에 마감하니 조금 일찍 가세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 돈화문로11나길 31-9</dd></div>
+          <div><dt>시간</dt><dd>매일 09:30–18:30 (디저트 마감 17:40)</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%B2%AD%EC%88%98%EB%8B%B9%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EB%8F%88%ED%99%94%EB%AC%B8%EB%A1%9C11%EB%82%98%EA%B8%B8%2031-9" target="_blank" rel="noopener" aria-label="청수당 베이커리 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=6866984292403809692&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="청수당 베이커리 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-seoyangmyeonok">
+        <div class="ph" role="img" aria-label="서양면옥 서순라길점 사진 자리 — 사진 준비 중">
+          <span class="ph-name">서양면옥 서순라길점</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>서양면옥 서순라길점</h4>
+          <span class="place-walk">도보 12분 · 0.8km</span>
+        </div>
+        <p class="place-kind">한옥 · 유럽 감성 퓨전 양식</p>
+        <p class="place-desc">서순라길 한옥을 고쳐 만든 퓨전 양식집. 매콤 토마토 치즈 쭈꾸미 파스타와 한우 육회 들기름 카펠리니, 보리 리조또가 대표 메뉴예요. 연말 기간에는 영업시간이 바뀌니 방문 전에 확인하세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 율곡로8길 45 1층</dd></div>
+          <div><dt>시간</dt><dd>12:00–22:00 · 연말 기간 영업시간 변동 있음 (방문 전 확인 권장)</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%84%9C%EC%96%91%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%88%9C%EB%9D%BC%EA%B8%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A8%EA%B3%A1%EB%A1%9C8%EA%B8%B8%2045" target="_blank" rel="noopener" aria-label="서양면옥 서순라길점 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=2808856691477599163&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="서양면옥 서순라길점 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-baekbujang">
+        <div class="ph" role="img" aria-label="백부장집 닭한마리 본관 사진 자리 — 사진 준비 중">
+          <span class="ph-name">백부장집 닭한마리 본관</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>백부장집 닭한마리 본관</h4>
+          <span class="place-walk">도보 14분 · 0.9km</span>
+        </div>
+        <p class="place-kind">닭한마리</p>
+        <p class="place-desc">종각역 2번 출구 근처의 닭한마리집. 진한 국물에 닭고기와 떡사리, 대파가 어우러진 닭한마리가 대표 메뉴예요. 깔끔한 육수에 새콤한 김치 양념 소스를 곁들여 마무리하기 좋습니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 삼봉로 100-1</dd></div>
+          <div><dt>시간</dt><dd>11:00–22:00 (평일 브레이크 15:00–17:00) · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EB%B0%B1%EB%B6%80%EC%9E%A5%EC%A7%91%20%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC%20%EB%B3%B8%EA%B4%80%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EB%B4%89%EB%A1%9C%20100-1" target="_blank" rel="noopener" aria-label="백부장집 닭한마리 본관 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=13093347328393235757&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="백부장집 닭한마리 본관 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-imun">
+        <div class="ph" role="img" aria-label="이문설농탕 사진 자리 — 사진 준비 중">
+          <span class="ph-name">이문설농탕</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>이문설농탕</h4>
+          <span class="place-walk">도보 15분 · 0.9km</span>
+        </div>
+        <p class="place-kind">전통 설농탕</p>
+        <p class="place-desc">사골과 도가니를 17시간 고아낸 뽀얀 국물의 설농탕 전문점. 담백하고 깊은 국물에 고기와 도가니가 넉넉하고, 아침 8시부터 열어 아침 식사로도 좋아요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 우정국로 38-13</dd></div>
+          <div><dt>시간</dt><dd>08:00–21:00 (일요일 ~20:00) · 브레이크 15:00–16:30</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%9D%B4%EB%AC%B8%EC%84%A4%EB%86%8D%ED%83%95%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C%2038-13" target="_blank" rel="noopener" aria-label="이문설농탕 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=17126362908567651575&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="이문설농탕 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-nampo">
+        <div class="ph" role="img" aria-label="남포면옥 사진 자리 — 사진 준비 중">
+          <span class="ph-name">남포면옥</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>남포면옥</h4>
+          <span class="place-walk">도보 19분 · 1.1km</span>
+        </div>
+        <p class="place-kind">평양냉면 · 한우어복쟁반</p>
+        <p class="place-desc">을지로의 오래된 평양냉면집. 담백한 육수에 메밀면을 담은 냉면과 온면, 비빔냉면이 기본이고, 얇은 소고기와 채소를 육수에 끓여 먹는 한우 어복쟁반이 대표 요리예요. 을지로입구역 1-1번 출구에서 도보 3분 거리입니다.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 중구 을지로3길 24</dd></div>
+          <div><dt>시간</dt><dd>11:30–22:00 (주말 ~21:00)</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EB%82%A8%ED%8F%AC%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B8%B8%2024" target="_blank" rel="noopener" aria-label="남포면옥 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=1864744106456239187&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="남포면옥 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-choryuhyang">
+        <div class="ph" role="img" aria-label="초류향 사진 자리 — 사진 준비 중">
+          <span class="ph-name">초류향</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>초류향</h4>
+          <span class="place-walk">도보 22분 · 1.3km</span>
+        </div>
+        <p class="place-kind">중식 (마파두부 · 참깨오리 · 탕수육)</p>
+        <p class="place-desc">시청역 근처 다동의 중식당. 사천식 마파두부와 참깨오리, 새우완자탕면과 대만식 쇠고기 탕면이 대표 메뉴예요. 평일 점심과 저녁 사이에는 브레이크타임이 있으니 시간을 확인하세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 중구 다동길 24-10</dd></div>
+          <div><dt>시간</dt><dd>평일 11:00–22:00 (브레이크 15:00–17:00) / 토 12:00–21:00 (브레이크 16:00–17:00) · 일요일 휴무</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%B4%88%EB%A5%98%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%8B%A4%EB%8F%99%EA%B8%B8%2024-10" target="_blank" rel="noopener" aria-label="초류향 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=1200952186531683746&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="초류향 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+      <article class="place place--pick" id="p-hwamok">
+        <div class="ph" role="img" aria-label="화목순대국 광화문1호점 사진 자리 — 사진 준비 중">
+          <span class="ph-name">화목순대국 광화문1호점</span>
+          <span class="ph-note">사진 준비 중</span>
+        </div>
+        <div class="place-head">
+          <h4 class="place-title"><span class="pick-mark" aria-hidden="true">★</span>화목순대국 광화문1호점</h4>
+          <span class="place-walk">도보 25분 · 1.5km</span>
+        </div>
+        <p class="place-kind">순대국 · 내장탕</p>
+        <p class="place-desc">광화문역 1번 출구에서 도보 2분 거리의 순대국집. 얼큰하고 진한 국물에 순대와 내장, 고기가 듬뿍 들어간 순대국과 내장탕이 대표 메뉴예요. 주말에는 쉬고 평일에도 브레이크타임이 있으니 시간을 챙겨 가세요.</p>
+        <dl class="place-facts">
+          <div><dt>주소</dt><dd>서울 종로구 새문안로5길 11</dd></div>
+          <div><dt>시간</dt><dd>평일 운영 (토·일 휴무) · 브레이크타임 있음</dd></div>
+        </dl>
+        <div class="place-foot">
+          <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%ED%99%94%EB%AA%A9%EC%88%9C%EB%8C%80%EA%B5%AD%20%EA%B4%91%ED%99%94%EB%AC%B81%ED%98%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%83%88%EB%AC%B8%EC%95%88%EB%A1%9C5%EA%B8%B8%2011" target="_blank" rel="noopener" aria-label="화목순대국 광화문1호점 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+          <a class="map-btn map-btn--g" href="https://maps.google.com/?cid=17919900399970791135&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener" aria-label="화목순대국 광화문1호점 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+        </div>
+      </article>
+        </div>
+      </div>
+
+      <p class="ruler-note">방문 전 지도 앱에서 영업시간·휴무일을 한 번 더 확인해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 04 추천 코스 ===================== -->
+  <section class="sec sec--tint sec-courses" id="courses" aria-labelledby="courses-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">04 · WALKING COURSES</p>
+        <h2 class="h2" id="courses-title">이렇게 걸어 보세요</h2>
+        <p class="lede">서울데이즈 문 앞에서 시작하는 다섯 가지 하루. 코스 속 장소 이름을 누르면 장소 카드로 이동해요.</p>
+      </header>
+
+      <article class="course-feature" aria-labelledby="cf-title">
+        <div class="cf-head">
+          <p class="course-cond">★ 서울데이즈 대표 · 저녁</p>
+          <h3 class="cf-title" id="cf-title">시장에서 사 와서 SEOUL TABLE에</h3>
+          <p class="cf-en">A warm evening, from Gwangjang Market to our table.</p>
+        </div>
+        <div class="cf-body">
+          <ol class="steps steps--light">
+            <li><a href="#p-gwangjang">광장시장</a>에서 빈대떡과 꼬마김밥 포장하기</li>
+            <li><a href="#p-cheonggye">청계천</a> 물길을 따라 걸어서 돌아오기</li>
+            <li>서울데이즈 <strong>SEOUL TABLE</strong>에 펼쳐 놓고 함께 먹기</li>
+            <li>포토프린터로 오늘 한 장 뽑아 포토월에 남기기</li>
+          </ol>
+          <p class="cf-note">서울데이즈가 가장 따뜻해지는 저녁이에요. 포장 후 돌아오는 길에 편의점에서 음료 한 잔 챙기셔도 좋아요.</p>
+        </div>
+      </article>
+
+      <div class="courses-grid">
+        <article class="course">
+          <p class="course-cond">체크인 15:00 이후</p>
+          <h3 class="course-title">도착한 날 저녁</h3>
+          <ol class="steps">
+            <li>짐 풀고 <a href="#p-ikseon">익선동 한옥거리</a> 한 바퀴</li>
+            <li><a href="#p-samhae">삼해집</a> 보쌈 또는 <a href="#p-pocha">종로3가 포장마차거리</a></li>
+            <li><a href="#p-seosunra">서순라길</a>·<a href="#p-cheonggye">청계천</a> 밤 산책</li>
+          </ol>
+        </article>
+        <article class="course">
+          <p class="course-cond">2박 이상 머문다면</p>
+          <h3 class="course-title">하루 종일 걷는 날</h3>
+          <ol class="steps">
+            <li>오전 <a href="#p-changdeok">창덕궁</a>·<a href="#p-jongmyo">종묘</a></li>
+            <li>점심 <a href="#p-chanyang">찬양집</a> 칼국수 또는 <a href="#p-yujin">유진식당</a></li>
+            <li>오후 <a href="#p-ssamzigil">인사동 쌈지길</a></li>
+            <li><a href="#p-horangi">세운상가 호랑이카페</a></li>
+            <li>저녁 <a href="#p-gwangjang">광장시장</a></li>
+          </ol>
+        </article>
+        <article class="course">
+          <p class="course-cond">체크아웃 11:00</p>
+          <h3 class="course-title">체크아웃 날 오전</h3>
+          <ol class="steps">
+            <li>아침 <a href="#p-tapgol">탑골공원</a>·<a href="#p-cheonggye">청계천</a> 산책</li>
+            <li>체크아웃</li>
+            <li>점심 <a href="#p-yujin">유진식당</a>·<a href="#p-chanyang">찬양집</a></li>
+            <li>종로3가역에서 다음 목적지로</li>
+          </ol>
+        </article>
+        <article class="course">
+          <p class="course-cond">비 오는 날 · 추운 날</p>
+          <h3 class="course-title">실내 위주 하루</h3>
+          <ol class="steps">
+            <li><a href="#p-nakwon">낙원상가</a> 악기상가 구경</li>
+            <li>익선동 <a href="#p-cheongsudang">청수당</a> 한옥 카페</li>
+            <li>지붕 있는 <a href="#p-gwangjang">광장시장</a> 골목</li>
+            <li>돌아와서 따뜻한 차 &amp; 사진 인화</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 05 이용 안내 ===================== -->
+  <section class="sec sec-info" id="info" aria-labelledby="info-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">05 · GOOD TO KNOW</p>
+        <h2 class="h2" id="info-title">이용 안내</h2>
+        <p class="lede">서울데이즈에서 머무는 동안 필요한 시간과 주소, 오시는 길.</p>
+      </header>
+
+      <div class="info-grid">
+        <div class="info-block">
+          <p class="info-k">CHECK-IN · CHECK-OUT</p>
+          <div class="times">
+            <div class="time-col"><span>체크인</span><strong>15:00</strong></div>
+            <span class="time-sep" aria-hidden="true"></span>
+            <div class="time-col"><span>체크아웃</span><strong>11:00</strong></div>
+          </div>
+          <p class="info-add">비대면 셀프 체크인</p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-k">ADDRESS</p>
+          <div class="addr-line">
+            <p class="addr-text">서울 종로구 종로 111-1, 2층</p>
+            <button type="button" class="copy-btn" id="copy-addr" data-copy="서울 종로구 종로 111-1, 2층" aria-label="주소 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="12" rx="1.5"/><path d="M15.5 8.5V5.8A1.3 1.3 0 0 0 14.2 4.5H5.8A1.3 1.3 0 0 0 4.5 5.8v9.4a1.3 1.3 0 0 0 1.3 1.3h2.7"/></svg>
+              <span id="copy-label">주소 복사</span>
+            </button>
+          </div>
+          <div class="info-mapbtns">
+            <a class="map-btn map-btn--n" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20111-1" target="_blank" rel="noopener" aria-label="서울데이즈 N 지도(네이버)에서 열기 (새 창)">N 지도</a>
+            <a class="map-btn map-btn--g" href="https://maps.app.goo.gl/oWVgppfqPKbcL4U68" target="_blank" rel="noopener" aria-label="서울데이즈 G 지도(구글)에서 열기 (새 창)">G 지도</a>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <p class="info-k">SUBWAY</p>
+          <p class="subway-text">종로3가역 1호선 1번 출구 도보 1분 · 3호선 2-1번 · 5호선 5번 출구</p>
+        </div>
+      </div>
+
+      <div class="info-cta">
+        <a class="cta-btn" href="https://helloseouldays.com/">서울데이즈 둘러보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-logo">SEOUL DAYS</p>
+      <p class="foot-addr">서울특별시 종로구 종로 111-1, 2층<br>종로3가 동네 가이드</p>
+    </div>
+    <div class="foot-links">
+      <a href="#map">문 앞 지도</a>
+      <a href="#walk">볼거리</a>
+      <a href="#eat">맛집·카페</a>
+      <a href="#courses">추천 코스</a>
+      <a href="#info">이용 안내</a>
+      <a href="https://helloseouldays.com/">helloseouldays.com</a>
+    </div>
+    <p class="foot-copy">© 2026 SEOUL DAYS · Stay together. Live Seoul.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">주소를 복사했습니다</div>
+
+<script>
+
+(function(){
+  /* 1) 상단 메뉴 스크롤 스파이 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var ids = ['map','walk','eat','courses','info'];
+  var secs = ids.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var ticking = false;
+  function hdrH(){
+    var v = getComputedStyle(document.documentElement).getPropertyValue('--hdr-h');
+    var n = parseFloat(v);
+    return isNaN(n) ? 78 : n;
+  }
+  function updateNav(){
+    ticking = false;
+    var line = window.scrollY + hdrH() + 70;
+    var cur = null;
+    secs.forEach(function(s){
+      var top = s.getBoundingClientRect().top + window.scrollY;
+      if (top <= line) cur = s.id;
+    });
+    links.forEach(function(a){
+      var on = a.getAttribute('data-nav') === cur;
+      a.classList.toggle('is-active', on);
+      if (on) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  function onScroll(){
+    if (!ticking) { ticking = true; window.requestAnimationFrame(updateNav); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', updateNav);
+  updateNav();
+
+  /* 1-2) 상단 바: 히어로(깊은 숲색) 위에서는 투명, 스크롤하면 린넨 — helloseouldays.com 과 같음 */
+  var hdr = document.getElementById('hdr');
+  function updateHeader(){
+    if (!hdr) return;
+    var solid = window.scrollY > 40 || document.body.classList.contains('menu-open');
+    hdr.classList.toggle('is-solid', solid);
+  }
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  window.addEventListener('resize', updateHeader);
+  updateHeader();
+
+  /* 1-3) 모바일 메뉴 패널 (≤700px) — helloseouldays.com 과 같음 */
+  var menuBtn = document.getElementById('menu-btn');
+  var mpanel = document.getElementById('mpanel');
+  if (menuBtn && mpanel) {
+    var setMenu = function(open){
+      document.body.classList.toggle('menu-open', open);
+      mpanel.classList.toggle('is-open', open);
+      mpanel.setAttribute('aria-hidden', open ? 'false' : 'true');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+      updateHeader();
+    };
+    menuBtn.addEventListener('click', function(){
+      setMenu(!document.body.classList.contains('menu-open'));
+    });
+    Array.prototype.forEach.call(mpanel.querySelectorAll('a'), function(a){
+      a.addEventListener('click', function(){ setMenu(false); });
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && document.body.classList.contains('menu-open')) setMenu(false);
+    });
+    window.addEventListener('resize', function(){
+      if (window.innerWidth > 700 && document.body.classList.contains('menu-open')) setMenu(false);
+    });
+  }
+
+  /* 2) 주소 복사 + 토스트 */
+  var copyBtn = document.getElementById('copy-addr');
+  var copyLabel = document.getElementById('copy-label');
+  var toast = document.getElementById('toast');
+  var toastTimer = null, doneTimer = null;
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-on'); }, 2400);
+  }
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(
+        function(){ return true; },
+        function(){ return legacyCopy(text); }
+      );
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var text = copyBtn.getAttribute('data-copy') || '';
+      copyText(text).then(function(ok){
+        if (ok) {
+          copyBtn.classList.add('is-done');
+          if (copyLabel) copyLabel.textContent = '복사했어요';
+          showToast('주소를 복사했습니다');
+          clearTimeout(doneTimer);
+          doneTimer = setTimeout(function(){
+            copyBtn.classList.remove('is-done');
+            if (copyLabel) copyLabel.textContent = '주소 복사';
+          }, 2000);
+        } else {
+          showToast('복사가 어려우면 주소를 길게 눌러 선택해 주세요: ' + text);
+        }
+      });
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
