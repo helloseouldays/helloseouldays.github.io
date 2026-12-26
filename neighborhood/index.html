@@ -299,6 +299,15 @@ html[data-lang="en"] .foot-addr,html[data-lang="zh"] .foot-addr,html[data-lang="
 html[data-lang="zh"] .h2,html[data-lang="ja"] .h2,html[data-lang="zh"] .hero h1,html[data-lang="ja"] .hero h1,html[data-lang="zh"] .sub-title,html[data-lang="ja"] .sub-title,html[data-lang="zh"] .cf-title,html[data-lang="ja"] .cf-title,html[data-lang="zh"] .course-title,html[data-lang="ja"] .course-title{letter-spacing:.02em}
 html[data-lang="zh"] .eyebrow,html[data-lang="ja"] .eyebrow,html[data-lang="zh"] .sub-eyebrow,html[data-lang="ja"] .sub-eyebrow,html[data-lang="zh"] .info-k,html[data-lang="ja"] .info-k{letter-spacing:.18em}
 html[data-lang="zh"] .hero-sub,html[data-lang="ja"] .hero-sub,html[data-lang="zh"] .lede,html[data-lang="ja"] .lede,html[data-lang="zh"] .place-desc,html[data-lang="ja"] .place-desc{letter-spacing:0}
+/* 中文 · 日本語 제목은 단어 덩어리(keep-all)로 끊어, 괄호 안 한국어 상호나 가타카나 단어가 줄 앞뒤로 찢어지지 않게 */
+html[data-lang="zh"] .place-title,html[data-lang="ja"] .place-title,
+html[data-lang="zh"] .r-name,html[data-lang="ja"] .r-name,
+html[data-lang="zh"] .ph-name,html[data-lang="ja"] .ph-name,
+html[data-lang="zh"] .sub-title,html[data-lang="ja"] .sub-title,
+html[data-lang="zh"] .course-title,html[data-lang="ja"] .course-title,
+html[data-lang="zh"] .cf-title,html[data-lang="ja"] .cf-title{word-break:keep-all;overflow-wrap:anywhere}
+/* 中文 · 日本語 카드는 제목이 길어 걸음 시간과 한 줄에 안 들어가면 제목을 먼저 한 줄 다 쓰고 걸음 시간을 아래 줄로 내립니다 */
+html[data-lang="zh"] .place-head,html[data-lang="ja"] .place-head{flex-wrap:wrap;gap:2px 10px}
 
 /* ---------- 반응형 ---------- */
 @media (max-width:980px){
