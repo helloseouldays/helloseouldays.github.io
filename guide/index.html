@@ -1293,6 +1293,26 @@ body.lb-lock{overflow:hidden}
   .pt-g6{grid-template-columns:repeat(3,minmax(0,1fr))}
   .pt-g2{max-width:420px}
 }
+
+/* ---------- 동네 가이드 링크 버튼 (2026-12-29) ----------
+   환영 카드(#welcome)와 빠른 메뉴(#menu) 사이에 단독 배너 버튼으로 둔다.
+   새 창으로 열리고, 문구는 기존 .ko/.en/.zh/.ja 클래스 전환을 그대로 따른다. */
+.ng-guide{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  min-height:58px;padding:14px 18px;
+  background:#1c3c31;border:1px solid #1c3c31;border-radius:16px;
+  color:#fffaf0;text-decoration:none;text-align:center;
+  font-family:var(--sans);font-size:clamp(15.5px,4.5vw,17px);font-weight:700;
+  line-height:1.35;letter-spacing:.005em;
+  box-shadow:0 8px 20px rgba(28,60,49,.16);
+  transition:background .16s ease,transform .12s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.ng-guide .ic{flex:none;font-size:20px;line-height:1;font-family:var(--sans)}
+.ng-guide .t{min-width:0}
+.ng-guide:hover{background:#254a3d;border-color:#254a3d}
+.ng-guide:active{transform:translateY(1px)}
+.ng-guide:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -1425,6 +1445,17 @@ body.lb-lock{overflow:hidden}
       <span class="t">Stay together. Live Seoul.</span>
     </div>
   </section>
+
+  <!-- ============ NEIGHBORHOOD GUIDE LINK (2026-12-29) ============ -->
+  <a class="ng-guide" href="https://helloseouldays.com/neighborhood/" target="_blank" rel="noopener noreferrer">
+    <span class="ic" aria-hidden="true">🧭</span>
+    <span class="t">
+      <span class="ko">서울데이즈 동네 가이드 →</span>
+      <span class="en">Seoul Days Neighborhood Guide →</span>
+      <span class="zh">Seoul Days 周边指南 →</span>
+      <span class="ja">Seoul Days 周辺ガイド →</span>
+    </span>
+  </a>
 
   <!-- ============ QUICK MENU (hybrid: icon grid -> opened sections) ============ -->
   <section class="card quick" id="menu" aria-labelledby="menu-h">
